@@ -1,0 +1,5 @@
+{
+  "voronoiCellShift": 0,
+  "generationMode": "INFINITE_TESSELLATION",
+  "maxFiniteRadiusBlocks": 10000
+}

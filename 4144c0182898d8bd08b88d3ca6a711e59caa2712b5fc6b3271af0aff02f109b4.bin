@@ -1,0 +1,53 @@
+#Client-side settings for Simple Voice Distance
+[voice_hud]
+	#Horizontal offset of the voice HUD icon (pixels)
+	# Default: -50
+	# Range: -4000 ~ 4000
+	hudOffsetX = -50
+	#Vertical offset of the voice HUD icon (pixels)
+	# Default: -3
+	# Range: -4000 ~ 4000
+	hudOffsetY = -3
+	#Horizontal offset of the voice mode tag (pixels)
+	# Default: 0
+	# Range: -200 ~ 200
+	modeTagOffsetX = 0
+	#Vertical offset of the voice mode tag (pixels)
+	# Default: -20
+	# Range: -200 ~ 200
+	modeTagOffsetY = -20
+	#Show voice mode tag (e.g. [WHISPER], [NORMAL], [CALL], [SHOUT]) next to player names
+	showVoiceModeTag = true
+	#Show welcome message on client login
+	showWelcomeMessage = true
+	showChatPrefix = true
+	#Look of the voice range display (toggle key: V). Ignored if the server forces a style
+	#Allowed Values: PARTICLES, DOME, WALL, GLOW, PULSE
+	visualStyle = "WALL"
+	#Briefly show the voice range when switching mode
+	showRangeOnModeChange = true
+	#Color of the voice range display as RGB number, -1 = color of the current mode
+	# Default: -1
+	# Range: -1 ~ 16777215
+	visualColor = -1
+	#Brightness of the voice range display in percent (100 = normal, below = darker, above = lighter)
+	# Default: 100
+	# Range: 0 ~ 200
+	visualBrightness = 100
+	#Which HUD icon to use (0 = default)
+	# Default: 0
+	# Range: 0 ~ 99
+	hudIcon = 0
+	#Change the HUD icon when muted, deafened, talking or disconnected (if the icon has these variants)
+	statusIcons = true
+	#Menu theme: DEFAULT, WINTER, HALLOWEEN, WOLF
+	#Allowed Values: DEFAULT, WINTER, HALLOWEEN, WOLF
+	uiTheme = "DEFAULT"
+	#How many seconds the voice range display stays visible
+	# Default: 3
+	# Range: 1 ~ 10
+	visualSeconds = 3
+	#How far away a player can be to change their volume with right mouse button + scroll (blocks)
+	# Default: 16
+	# Range: 3 ~ 48
+	volumeTargetRange = 16

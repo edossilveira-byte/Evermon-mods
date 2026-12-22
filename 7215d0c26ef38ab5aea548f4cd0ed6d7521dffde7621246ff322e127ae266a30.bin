@@ -1,0 +1,50 @@
+{
+  "capturedDropTargets": [
+    "player_inventory"
+  ],
+  "capturedProhibitedItems": [],
+  "defeatedDropTargets": [
+    "pokemon_world_position"
+  ],
+  "defeatedProhibitedItems": [],
+  "evolutionDropTargets": [
+    "player_inventory"
+  ],
+  "evolutionProhibitedItems": [],
+  "hatchedDropTargets": [
+    "player_inventory"
+  ],
+  "hatchedProhibitedItems": [],
+  "killedDropTargets": [
+    "pokemon_world_position"
+  ],
+  "killedProhibitedItems": [],
+  "levelUpDropTargets": [
+    "player_inventory"
+  ],
+  "levelUpProhibitedItems": [],
+  "releasedDropTargets": [
+    "player_inventory"
+  ],
+  "releasedProhibitedItems": [],
+  "resurrectedDropTargets": [
+    "player_inventory",
+    "pokemon_world_position"
+  ],
+  "resurrectedProhibitedItems": [],
+  "starterChosenDropTargets": [
+    "player_inventory"
+  ],
+  "starterChosenProhibitedItems": [],
+  "tickedDropTargets": [
+    "pokemon_world_position"
+  ],
+  "tickedProhibitedItems": [],
+  "victoryDropTargets": [
+    "pokemon_held_item"
+  ],
+  "victoryProhibitedItems": [],
+  "legacyMode": true,
+  "granularDropPeriods": {},
+  "debug": false
+}

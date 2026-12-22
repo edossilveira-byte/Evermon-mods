@@ -1,0 +1,7 @@
+{
+  "earnCobbleDollarsFromNPC": true,
+  "earnCobbleDollarsFromWildPokemon": true,
+  "earnCobbleDollarsFromQuickBattle": false,
+  "cobbleDollarsIncomeMultiplier": 1.25,
+  "playerDataSaveFrequency": 5
+}

@@ -1,0 +1,40 @@
+{
+  "enableDefaultRegionSpawn": true,
+  "setWorldSpawnToRegion": true,
+  "defaultSpawnRegion": "kanto",
+  "maxSpawnSearchRadius": 12000,
+  "enableRegionalEvolutionLock": true,
+  "isUnique": false,
+  "regionWeight": 5000,
+  "minSearchRadius": 5000,
+  "maxSearchRadius": 60000,
+  "ticketWeight": 10,
+  "enableCanonicalRegionalBiomes": true,
+  "moddedBiomePolicy": "INFER_BY_TAGS",
+  "enableRegionalEcologicalProxy": true,
+  "ecologicalProxyWeightMultiplier": 0.75,
+  "regionBiomeOverrides": {},
+  "enableRegionAdaptiveHabitats": true,
+  "habitatEmptyBehavior": "COMPACT_AND_FALLBACK",
+  "respectCustomPlayerHabitats": true,
+  "habitatRegionalOverrides": {},
+  "modIntegrations": {
+    "rctmod": {
+      "enabled": true,
+      "overworldOnly": true,
+      "nonCanonicalPolicy": "ALLOW_ALL",
+      "restrictTrainerSpawnerBlocks": false,
+      "trainerRegionOverrides": {}
+    }
+  },
+  "regionOverrides": {},
+  "structureRegionBindings": {
+    "cobblemon:ruins/stonjourner_henge_ruins": "galar",
+    "cobblemon:ruins/deserted_gimmi_tower": "paldea",
+    "cobblemon:ruins/frozen_gimmi_tower": "paldea",
+    "cobblemon:ruins/lush_gimmi_tower": "paldea",
+    "cobblemon:ruins/rooted_gimmi_tower": "paldea",
+    "cobblemon:ruins/sunscorched_gimmi_tower": "paldea",
+    "cobblemon:ruins/temperate_gimmi_tower": "paldea"
+  }
+}

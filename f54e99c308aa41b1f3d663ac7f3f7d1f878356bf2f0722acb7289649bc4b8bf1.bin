@@ -1,0 +1,79 @@
+#Voice distance settings
+[voice_distance]
+
+	#Whisper
+	[voice_distance.whisper]
+		#Enable whisper mode
+		enabled = true
+		#Maximum whisper distance
+		# Default: 4.0
+		# Range: 1.0 ~ 48.0
+		distance = 4.0
+
+	#Normal
+	[voice_distance.normal]
+		#Enable normal mode
+		enabled = true
+		#Maximum normal distance
+		# Default: 15.0
+		# Range: 1.0 ~ 48.0
+		distance = 15.0
+
+	#Call
+	[voice_distance.call]
+		#Enable call mode
+		enabled = true
+		#Maximum call distance
+		# Default: 30.0
+		# Range: 1.0 ~ 48.0
+		distance = 30.0
+
+	#Shout
+	[voice_distance.shout]
+		#Enable shout mode
+		enabled = true
+		#Maximum shout distance
+		# Default: 48.0
+		# Range: 1.0 ~ 48.0
+		distance = 48.0
+
+#Voice fade
+[voice_fade]
+	#Percentage of the maximum distance where fading starts
+	# Default: 65.0
+	# Range: 0.0 ~ 100.0
+	startPercent = 65.0
+	#Maximum fade volume multiplier
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	volume = 1.0
+
+#Voice range display
+[visual]
+	#Force one display style for all players
+	forceStyle = false
+	#Style used when forceStyle is true: PARTICLES, DOME, WALL, GLOW, PULSE
+	#Allowed Values: PARTICLES, DOME, WALL, GLOW, PULSE
+	style = "WALL"
+
+#General
+[general]
+	#Cooldown duration in seconds for cycling voice distance mode
+	# Default: 1
+	# Range: 0 ~ 60
+	cooldownSeconds = 1
+	#Show how far away other players are in the player volume menu
+	showPlayerDistance = true
+	#Hide spectators in the player volume menu and from right click + scroll
+	hideSpectators = true
+	#Hide vanished players (not in the tab list) in the player volume menu
+	hideVanished = true
+	#Allow players to open the player volume menu
+	playerMenuEnabled = true
+
+#Messages
+[messages]
+	#Show welcome message on client login
+	showWelcomeMessage = true
+	#Show voice distance in chat
+	showChatPrefix = true

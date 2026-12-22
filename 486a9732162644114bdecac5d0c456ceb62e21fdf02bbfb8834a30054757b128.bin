@@ -1,0 +1,26 @@
+#Cobblemon Optimizer - conservative, reversible controls.
+[optimizer]
+	enabled = true
+
+	#Server-side Cobblemon ticking. Only idle, distant Pokemon are sampled.
+	[optimizer.cobblemonServer]
+		enabled = true
+		# Default: 64
+		# Range: 16 ~ 256
+		activePlayerRadius = 64
+		# Default: 2
+		# Range: 1 ~ 4
+		farTickDivisor = 2
+		# Default: 4
+		# Range: 1 ~ 8
+		veryFarTickDivisor = 4
+
+	#Client-side Pokemon rendering controls.
+	[optimizer.cobblemonClient]
+		distanceCulling = true
+		# Default: 128
+		# Range: 32 ~ 512
+		renderDistance = 128
+		# Default: 60
+		# Range: 20 ~ 240
+		targetFps = 60

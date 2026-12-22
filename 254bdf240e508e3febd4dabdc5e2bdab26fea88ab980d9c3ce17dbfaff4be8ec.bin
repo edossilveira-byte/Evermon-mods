@@ -1,0 +1,16 @@
+{
+  "ForceHidePokeball": false,
+  "AccuratePokeballIfAvailable": true,
+  "ShowPokemonType": true,
+  "ShowStatsStages": true,
+  "ShowTerrain": true,
+  "ShowHazards": true,
+  "ShowWeather": true,
+  "ShowOther": true,
+  "StatsRenderType": "MULTIPLIER",
+  "StatsFontScale": 0.5,
+  "WeatherRoomFontScale": 1.0,
+  "HazardFontScale": 1.0,
+  "PokeballSize": 0.45,
+  "TypeSize": 0.45
+}

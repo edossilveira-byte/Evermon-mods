@@ -1,0 +1,14 @@
+{
+  "baseCobblemonLootEnabled": true,
+  "checkDiagonal": false,
+  "chanceToDrop": 1.0,
+  "pastureDropTargets": [
+    "pasturecollector:pasture_collector_storage"
+  ],
+  "pastureProhibitedItems": [],
+  "tickType": "RANDOM_TICK",
+  "targetMon": "RANDOM",
+  "blockTickInterval": 0,
+  "playCryOnDrop": false,
+  "debug": false
+}
